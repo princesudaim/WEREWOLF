@@ -1,5 +1,5 @@
 {
-  "revision": "1fc38c414892",
+  "revision": "dd30b8bec77e",
   "launch_layout": "index.html and assets at ZIP root",
   "website_files": {
     "icons/icon-512.png": {
@@ -11,15 +11,15 @@
       "sha256": "3d1d6e8ab0b46d72ed1a8ada60e3165363ae89ebea5ea3998e001b7def49dd89"
     },
     "index.html": {
-      "sha256": "99be0d0e55cc81b72c9e5e8905691ce7d80428211df798159b79edfd1a9fc160",
-      "size": 1548670
+      "sha256": "da8b6d0cfd1a52bb2b5ba7b00df3fccb47a0d762fafff78338c7340b8c7e6ac5",
+      "size": 1548878
     },
     "manifest.webmanifest": {
       "size": 624,
       "sha256": "38fa605b11a58925cce86316a4781867c187307a482cb678d81c847b1f1b23b7"
     },
     "sw.js": {
-      "sha256": "969f0be697382e30e0bb252d3769fee7d16b9b0722ebc27b839ff65fdc2610cb",
+      "sha256": "06dc2e830436845ff35e43b74a7e2494ff5394238f9f8c4a92a6e0b538fa2378",
       "size": 33961
     },
     "werewolf/audio/ballot/v1/ballot-enderman.wav": {
